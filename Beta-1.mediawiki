@@ -39,6 +39,7 @@ To create a ROM Hack Project:
 # Use the Solution -> Build menu item, and wait for loading to complete.
 # When everything's finished, use Windows Explorer to browse to the directory you chose in step 4.  Look in /{SolutionName}/ModPack/Output for the files that were just built.  The .zip file is a redistributable ROM patcher.  If you chose "Build 3DS", you'll see a Gateway compatible .3DS file, which can also be converted to .CIA with external tools.  If you chose "Build HANS", you'll see a folder called Hans SD.  The contents of Hans SD can be copied to the root of your SD card.
 # If you used a NDS ROM, click the ModPack project in Solution Explorer, and you can use the Project -> Run menu item to run the output in DeSmuMe.
+# To open an existing solution, use File -> Open -> Open (Auto-Detect File Type), and browse to the *.skysln file.
 
 == Supported Mod Types ==
 There are a few mod types that come with this version of Sky Editor:
@@ -71,6 +72,7 @@ There may be others, but the ones above are currently the only ''supported'' one
 == Known Issues ==
 In addition to the bugs listed above:
 * Many changes are not merge safe, meaning you can't apply multiple mods to the same ROM yet if they alter the same files.  The only exception are the text_*.str files in PMD: Explorers of Sky.
+* Existing projects currently cannot be added to solutions.
 
 == Planned Features ==
 * Menu item to deploy the output of a ModPack project to copy a .3DS file to a Gateway MicroSD, or Hans files to a 3DS SD.
