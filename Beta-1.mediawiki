@@ -6,14 +6,6 @@ Download: Coming soon...
 
 Download: [http://images.uniquegeeks.net/SkyEditor/2016-02-16.png Screenshot]
 
-== Changes since 2016-01-30 ==
-
-* General bug fixes
-* Sky Editor will warn you if you try to close the program with unsaved changes to the solution.
-* PsmdLuaProject now supports editing the message.bin files, providing a convenient UI to add or edit entries.
-* Solution build progress can be seen on a per-project basis.
-* Some things have been sped up and will run asynchronously when appropriate.
-
 == Usage Tutorial ==
 To run Sky Editor in the first place:
 
