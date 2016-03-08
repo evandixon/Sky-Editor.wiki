@@ -29,7 +29,7 @@ To create a ROM Hack Project:
 # The Short Name property in the previous step controls what the romfs and code files in Hans will be called.  I haven't found any ''rules'' described anywhere for naming, so I recommend having this somewhat short (9 characters works, I don't know about more).
 # (Optional) Put a file called Modpack.smdh into the /{SolutionName}/ModPack/ directory, located wherever you chose in step 4.  This will be shown in the Homebrew Launcher if you chose "Build Hans".  If you do not have a smdh file you want to use, you can copy /{SolutionName}/BaseRom/Raw Files/exefs/icon.bin.  If you do not do this step, the homebrew launcher shortcut will just show that it launches Hans.
 # Use the Solution -> Build menu item, and wait for loading to complete.
-# When everything's finished, use Windows Explorer to browse to the directory you chose in step 4.  Look in /{SolutionName}/ModPack/Output for the files that were just built.  The .zip file is a redistributable ROM patcher.  If you chose "Build 3DS", you'll see a Gateway compatible .3DS file, which can also be converted to .CIA with external tools.  If you chose "Build HANS", you'll see a folder called Hans SD.  The contents of Hans SD can be copied to the root of your SD card.
+# When everything's finished, use Windows Explorer to browse to the directory you chose in step 4.  Look in /{SolutionName}/ModPack/Output for the files that were just built.  The .zip file is a redistributable ROM patcher (see below for permissions).  If you chose "Build 3DS", you'll see a Gateway compatible .3DS file, which can also be converted to .CIA with external tools.  If you chose "Build HANS", you'll see a folder called Hans SD.  The contents of Hans SD can be copied to the root of your SD card.
 # If you used a NDS ROM, click the ModPack project in Solution Explorer, and you can use the Project -> Run menu item to run the output in DeSmuMe.
 # To open an existing solution, use File -> Open -> Open (Auto-Detect File Type), and browse to the *.skysln file.
 
@@ -61,14 +61,32 @@ There are a few mod types that come with this version of Sky Editor:
 
 There may be others, but the ones above are currently the only ''supported'' ones.
 
+== Redistributable ROM Patcher Permissions==
+The whole point of the Mod solution is to generate this patcher, since most of the files used to create it are ''not'' redistributable.  It (theoretically) contains everything one would need to apply your ROM hack to their ROM.  You have full permission to redistribute this zip file in its unaltered form (that is, if Sky Editor is the only thing that touches the contents).  If you alter it, you only have permission to distribute it if it is clearly labeled as modified.
+
+The project files are ''probably'' finalized, but may change if there's a flaw in their design.  This means that if/when the patcher is updated, all you will ''probably'' need to do to create a new patcher zip is just use Solution -> Build again.  If the project format is changed intentionally, there will be instructions on how to convert the project, or move around the files.
+
 == Known Issues ==
 In addition to the bugs listed above:
 * Many changes are not merge safe, meaning you can't apply multiple mods to the same ROM yet if they alter the same files.  The only exception are the text_*.str files in PMD: Explorers of Sky.
 * Existing projects currently cannot be added to solutions.
 
 == Planned Features ==
+* Displaying credits in the program.
 * Menu item to deploy the output of a ModPack project to copy a .3DS file to a Gateway MicroSD, or Hans files to a 3DS SD.
 * Smdh designer.
 * Script and Language mod for PMD: Explorers of Sky
 * Official plugin support.  It ''has'' some now, but because things could change in the near future, documentation will not be provided until it has been finalized.
 * Extension gallery
+
+== Credits ==
+* psy_commando for writing several utilities used in Explorers of Sky editing.
+* Kaphotics for writing pk3DS, which is included, but its integration is not fully supported for the time being.
+* SciresM for writing 3DS Builder, which I modified to add command-line argument support.
+* Neimod, for writing ctrtool.
+* DarkFader, for writing ndstool.
+* Joshua MacDonald, for writing xdelta.
+* The DeSmuMe team, for writing, well, DeSmuMe.
+* PUC-Rio for lua
+* Christopher Snowhill for vgmstream, which is included, but its integration is not fully supported for the time being.
+* Several others, including those who wrote some of the WPF components I'm using
