@@ -6,6 +6,11 @@ Release Page: https://github.com/evandixon/Sky-Editor/releases/tag/v4.0.1.0b1
 
 [http://images.uniquegeeks.net/SkyEditor/2016-02-16.png Screenshot]
 
+== Requirements ==
+* The .Net Framework 4.6
+* Java, if you want to use the Script and Language mod for PSMD and PMD: GTI (see below).
+* Visual C++ Redistributable for Visual Studio 2013 for ctrtool.
+
 == Usage Tutorial ==
 To run Sky Editor in the first place:
 
