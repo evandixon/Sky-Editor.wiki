@@ -2,9 +2,9 @@ Sky Editor Beta 1 is a beta build of Sky Editor, designed to demonstrate its ROM
 
 This is (as the name implies) the first of the betas.  Many features not described on this page may be unstable or incomplete.  That being said, if you find an unstable or incomplete feature, reporting it shows people want it, and therefore it will likely be fixed sooner than later.
 
-Download: Coming soon...
+Release Page: https://github.com/evandixon/Sky-Editor/releases/tag/v4.0.1.0b1
 
-Download: [http://images.uniquegeeks.net/SkyEditor/2016-02-16.png Screenshot]
+[http://images.uniquegeeks.net/SkyEditor/2016-02-16.png Screenshot]
 
 == Usage Tutorial ==
 To run Sky Editor in the first place:
