@@ -11,6 +11,11 @@ Release Page: https://github.com/evandixon/Sky-Editor/releases/tag/v4.0.1.0b2
 * Java, if you want to use the Script and Language mod for PSMD and PMD: GTI (see below).
 * Visual C++ Redistributable for Visual Studio 2013 for ctrtool.
 
+== Changelog ==
+Since beta 1:
+* FARC F5 files not extracting on "Script and Language Mod" creation
+* Sky Editor crashing if the plugin directory doesn't exist.
+
 == Usage Tutorial ==
 To run Sky Editor in the first place:
 
